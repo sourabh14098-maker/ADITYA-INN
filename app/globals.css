@@ -1,0 +1,88 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Brand tokens */
+  --color-ivory: var(--ivory);
+  --color-sand: var(--sand);
+  --color-charcoal: var(--charcoal);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+:root {
+  color-scheme: light;
+
+  --ivory: #f7f2ea;
+  --sand: #e8dfd0;
+  --charcoal: #201c17;
+  --gold: #a9865c;
+  --gold-soft: #c3a985;
+
+  --background: #f7f2ea;
+  --foreground: #201c17;
+  --card: #fdfaf5;
+  --card-foreground: #201c17;
+  --popover: #fdfaf5;
+  --popover-foreground: #201c17;
+  --primary: #201c17;
+  --primary-foreground: #f7f2ea;
+  --secondary: #ece3d5;
+  --secondary-foreground: #3a332b;
+  --muted: #ece3d5;
+  --muted-foreground: #837a6c;
+  --accent: #a9865c;
+  --accent-foreground: #fdfaf5;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #ddd1bf;
+  --input: #ddd1bf;
+  --ring: #a9865c;
+
+  --radius: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/40;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  ::selection {
+    background-color: var(--gold);
+    color: var(--ivory);
+  }
+}
