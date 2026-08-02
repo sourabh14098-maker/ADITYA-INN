@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { cn } from '@/lib/utils'
 
 export function Logo({
@@ -8,10 +9,10 @@ export function Logo({
   light?: boolean
 }) {
   return (
-    <a
-      href="#home"
+    <Link
+      href="/"
       className={cn('group inline-flex flex-col leading-none', className)}
-      aria-label="ADITYA INN — home"
+      aria-label="ADITYA INN — Home"
     >
       <span
         className={cn(
@@ -32,6 +33,7 @@ export function Logo({
           Inn
         </span>
       </span>
-    </a>
+    </Link>
   )
 }
+

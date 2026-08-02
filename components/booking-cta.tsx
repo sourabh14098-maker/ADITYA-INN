@@ -8,9 +8,9 @@ export function BookingCTA() {
       <div className="absolute inset-0">
         <img
           src="/images/gallery-pool.png"
-          alt=""
-          aria-hidden="true"
+          alt="ADITYA INN courtyard pool at golden hour"
           className="h-full w-full object-cover"
+          loading="lazy"
         />
         <div className="absolute inset-0 bg-charcoal/80" />
       </div>
@@ -42,12 +42,13 @@ export function BookingCTA() {
         >
           <a
             href="#booking"
-            className="mt-10 inline-flex rounded-sm bg-gold px-10 py-4 text-sm font-medium tracking-wide text-accent-foreground transition-colors hover:bg-ivory hover:text-charcoal"
+            className="mt-10 inline-flex rounded-xs bg-gold px-9 py-4 text-xs font-medium tracking-[0.15em] text-accent-foreground uppercase transition-all duration-300 hover:bg-ivory hover:text-charcoal shadow-lg"
           >
-            Book Now
+            Book Your Stay
           </a>
         </motion.div>
       </div>
     </section>
   )
 }
+

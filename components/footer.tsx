@@ -1,5 +1,7 @@
+import Link from 'next/link'
 import { MapPin, Phone, Mail } from 'lucide-react'
 import { navLinks, contact } from '@/lib/site-data'
+import { hotel, whatsappLink } from '@/lib/hotel-config'
 
 function InstagramIcon(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -28,19 +30,19 @@ function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
   )
 }
 
-const socials = [
-  { icon: InstagramIcon, label: 'Instagram', href: 'https://instagram.com' },
-  { icon: FacebookIcon, label: 'Facebook', href: 'https://facebook.com' },
-  { icon: WhatsAppIcon, label: 'WhatsApp', href: 'https://wa.me/919876543210' },
-]
-
 export function Footer() {
+  const socials = [
+    { icon: InstagramIcon, label: 'Instagram', href: hotel.social.instagram },
+    { icon: FacebookIcon, label: 'Facebook', href: hotel.social.facebook },
+    { icon: WhatsAppIcon, label: 'WhatsApp', href: whatsappLink('Hello ADITYA INN! I am visiting from your website.') },
+  ]
+
   return (
     <footer className="bg-charcoal text-ivory/70">
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
-            <div className="flex flex-col leading-none">
+            <Link href="/" className="inline-flex flex-col leading-none">
               <span className="font-serif text-2xl tracking-[0.28em] text-ivory">ADITYA</span>
               <span className="mt-1 flex items-center gap-2">
                 <span className="h-px w-6 bg-gold" />
@@ -48,10 +50,9 @@ export function Footer() {
                   Inn
                 </span>
               </span>
-            </div>
-            <p className="mt-5 max-w-xs text-sm leading-relaxed text-ivory/60">
-              A premium boutique hotel built around warm hospitality, thoughtful comfort
-              and genuine care for every guest.
+            </Link>
+            <p className="mt-5 max-w-xs text-xs leading-relaxed text-ivory/60 sm:text-sm">
+              {hotel.description}
             </p>
             <div className="mt-6 flex gap-3">
               {socials.map((s) => (
@@ -61,7 +62,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-sm border border-ivory/15 text-ivory/70 transition-colors hover:border-gold hover:bg-gold hover:text-accent-foreground"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-xs border border-ivory/15 text-ivory/70 transition-colors hover:border-gold hover:bg-gold hover:text-accent-foreground"
                 >
                   <s.icon className="h-4 w-4" />
                 </a>
@@ -70,21 +71,21 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="text-xs font-medium tracking-[0.3em] text-ivory uppercase">Explore</h3>
-            <ul className="mt-5 space-y-3 text-sm">
+            <h3 className="text-[0.65rem] font-medium tracking-[0.3em] text-ivory uppercase">Explore</h3>
+            <ul className="mt-5 space-y-3 text-xs sm:text-sm">
               {navLinks.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} className="transition-colors hover:text-gold">
+                  <Link href={link.href} className="transition-colors hover:text-gold">
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
           </div>
 
           <div>
-            <h3 className="text-xs font-medium tracking-[0.3em] text-ivory uppercase">Contact</h3>
-            <ul className="mt-5 space-y-4 text-sm">
+            <h3 className="text-[0.65rem] font-medium tracking-[0.3em] text-ivory uppercase">Contact</h3>
+            <ul className="mt-5 space-y-4 text-xs sm:text-sm">
               <li className="flex gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
                 <span>{contact.address}</span>
@@ -105,23 +106,23 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="text-xs font-medium tracking-[0.3em] text-ivory uppercase">Visit</h3>
-            <ul className="mt-5 space-y-3 text-sm">
+            <h3 className="text-[0.65rem] font-medium tracking-[0.3em] text-ivory uppercase">Visit Us</h3>
+            <ul className="mt-5 space-y-3 text-xs sm:text-sm">
               <li>Check-in — {contact.checkIn}</li>
               <li>Check-out — {contact.checkOut}</li>
               <li>Front desk open 24/7</li>
             </ul>
-            <a
-              href="#booking"
-              className="mt-6 inline-flex rounded-sm bg-gold px-6 py-3 text-sm font-medium tracking-wide text-accent-foreground transition-colors hover:bg-ivory hover:text-charcoal"
+            <Link
+              href="/booking"
+              className="mt-6 inline-flex rounded-xs bg-gold px-6 py-3 text-xs font-medium tracking-[0.12em] text-accent-foreground uppercase transition-colors hover:bg-ivory hover:text-charcoal"
             >
               Book Your Stay
-            </a>
+            </Link>
           </div>
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-ivory/10 pt-8 text-xs text-ivory/50 sm:flex-row">
-          <p>© {new Date().getFullYear()} ADITYA INN. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} {hotel.name}. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="transition-colors hover:text-gold">
               Privacy Policy
@@ -135,3 +136,5 @@ export function Footer() {
     </footer>
   )
 }
+
+

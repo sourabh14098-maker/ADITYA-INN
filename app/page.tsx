@@ -12,6 +12,7 @@ import { Location } from '@/components/location'
 import { About } from '@/components/about'
 import { BookingCTA } from '@/components/booking-cta'
 import { Footer } from '@/components/footer'
+import { WhatsAppButton } from '@/components/whatsapp-button'
 
 export default function Page() {
   return (
@@ -30,6 +31,8 @@ export default function Page() {
       <About />
       <BookingCTA />
       <Footer />
+      <WhatsAppButton />
     </main>
   )
 }
+
