@@ -40,7 +40,7 @@ export function Experience() {
           className="mt-6 max-w-xl text-base leading-relaxed text-pretty text-ivory/80 sm:text-lg"
         >
           Slow mornings with filtered light, quiet evenings wrapped in comfort, and a
-          team that remembers your name. At ADITYA INN, every stay is designed to be
+          team that remembers your name. At THE GRAND AURELIA, every stay is designed to be
           remembered long after you leave.
         </motion.p>
       </div>

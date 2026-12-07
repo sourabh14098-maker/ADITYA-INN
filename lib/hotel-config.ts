@@ -9,19 +9,19 @@
  */
 
 export const hotel = {
-  name: 'ADITYA INN',
+  name: 'THE GRAND AURELIA',
   /** Short, human-friendly tagline used in the hero + metadata */
-  tagline: 'Stay. Relax. Feel at Home.',
+  tagline: 'Where Comfort Meets Elegance',
   description:
-    'A premium boutique hotel built around warm hospitality, thoughtful comfort and genuine care for every guest.',
+    'A luxury boutique sanctuary where timeless architecture, warm hospitality and thoughtful elegance create unforgettable stays.',
 
   // --- Contact -------------------------------------------------------------
   // Placeholder details — replace with the real hotel information.
-  address: '12 Rosewood Avenue, Civil Lines, Prayagraj, Uttar Pradesh 211001',
+  address: '12 Rosewood Avenue, Civil Lines, New Delhi 110001',
   phone: '+91 98765 43210',
   /** WhatsApp number in international format, digits only (no + or spaces). */
   whatsapp: '919876543210',
-  email: 'stay@adityainn.com',
+  email: 'stay@thegrandaurelia.com',
 
   // --- Stay times (easy to edit) ------------------------------------------
   checkIn: '12:00 PM',
@@ -30,7 +30,7 @@ export const hotel = {
   // --- Map -----------------------------------------------------------------
   // Placeholder search query — replace with the exact hotel name + address.
   // No fake coordinates are used; Google Maps resolves this query on load.
-  mapsQuery: 'ADITYA+INN+Civil+Lines+Prayagraj',
+  mapsQuery: 'Civil+Lines+New+Delhi',
 
   // --- Social links --------------------------------------------------------
   social: {

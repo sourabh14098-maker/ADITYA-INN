@@ -15,7 +15,7 @@ export function PageHeader({
   eyebrow,
   title,
   subtitle,
-  bgImage = '/images/hero.png',
+  bgImage = '/images/hero-lobby.jpg',
 }: PageHeaderProps) {
   return (
     <section className="relative flex min-h-[380px] items-center justify-center overflow-hidden bg-charcoal pt-20 pb-16 sm:min-h-[440px]">

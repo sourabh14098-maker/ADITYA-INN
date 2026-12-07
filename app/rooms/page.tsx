@@ -8,7 +8,7 @@ import { Footer } from '@/components/footer'
 import { WhatsAppButton } from '@/components/whatsapp-button'
 
 export const metadata = {
-  title: 'Rooms & Suites | ADITYA INN',
+  title: 'Rooms & Suites | THE GRAND AURELIA',
   description:
     'Explore our Deluxe Rooms, Premium Rooms and Family Suites. Designed for deep comfort, quiet luxury and rest.',
 }

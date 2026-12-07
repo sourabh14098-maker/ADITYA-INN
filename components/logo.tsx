@@ -12,26 +12,26 @@ export function Logo({
     <Link
       href="/"
       className={cn('group inline-flex flex-col leading-none', className)}
-      aria-label="ADITYA INN — Home"
+      aria-label="THE GRAND AURELIA — Home"
     >
+      <span className="flex items-center gap-2">
+        <span className="h-px w-5 bg-gold transition-all duration-300 group-hover:w-7" />
+        <span
+          className={cn(
+            'text-[0.58rem] font-medium tracking-[0.42em] uppercase transition-colors',
+            light ? 'text-gold-soft' : 'text-gold',
+          )}
+        >
+          The Grand
+        </span>
+      </span>
       <span
         className={cn(
-          'font-serif text-xl tracking-[0.28em] transition-colors sm:text-2xl',
+          'mt-0.5 font-serif text-xl tracking-[0.24em] transition-colors sm:text-2xl',
           light ? 'text-ivory' : 'text-charcoal',
         )}
       >
-        ADITYA
-      </span>
-      <span className="mt-1 flex items-center gap-2">
-        <span className="h-px w-6 bg-gold transition-all group-hover:w-8" />
-        <span
-          className={cn(
-            'text-[0.6rem] font-medium tracking-[0.5em] uppercase',
-            light ? 'text-ivory/70' : 'text-muted-foreground',
-          )}
-        >
-          Inn
-        </span>
+        AURELIA
       </span>
     </Link>
   )

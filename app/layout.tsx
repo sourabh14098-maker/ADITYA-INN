@@ -16,11 +16,11 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: 'ADITYA INN — Premium Boutique Hotel | Stay. Relax. Feel at Home.',
+  title: 'THE GRAND AURELIA — Luxury Boutique Hotel | Where Comfort Meets Elegance',
   description:
-    'Experience warm hospitality, thoughtfully designed rooms and a stay made memorable at ADITYA INN, a premium boutique hotel focused on comfort, cleanliness and genuine service.',
+    'Where Comfort Meets Elegance. Experience warm hospitality, thoughtfully designed rooms and refined luxury at THE GRAND AURELIA.',
   keywords: [
-    'ADITYA INN',
+    'THE GRAND AURELIA',
     'boutique hotel',
     'luxury hotel',
     'hotel booking',
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     'hospitality',
   ],
   openGraph: {
-    title: 'ADITYA INN — Premium Boutique Hotel',
+    title: 'THE GRAND AURELIA — Luxury Boutique Hotel',
     description:
-      'Stay. Relax. Feel at Home. Thoughtfully designed rooms and warm hospitality at ADITYA INN.',
+      'Where Comfort Meets Elegance. Thoughtfully designed rooms and warm hospitality at THE GRAND AURELIA.',
     type: 'website',
   },
   generator: 'v0.app',

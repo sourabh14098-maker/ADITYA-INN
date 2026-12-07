@@ -7,7 +7,7 @@ import { Footer } from '@/components/footer'
 import { WhatsAppButton } from '@/components/whatsapp-button'
 
 export const metadata = {
-  title: 'Amenities & Facilities | ADITYA INN',
+  title: 'Amenities & Facilities | THE GRAND AURELIA',
   description:
     'Discover our thoughtful hotel amenities including High-Speed Wi-Fi, Air Conditioning, 24/7 Front Desk, Dining, Secure Parking and Housekeeping.',
 }

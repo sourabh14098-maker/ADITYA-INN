@@ -9,8 +9,8 @@ export function About() {
         <Reveal>
           <div className="overflow-hidden rounded-md">
             <img
-              src="/images/about.png"
-              alt="Warm and welcoming ADITYA INN reception with fresh flowers"
+              src="/images/about.jpg"
+              alt="Warm and welcoming THE GRAND AURELIA reception with fresh flowers"
               className="aspect-[5/4] w-full object-cover"
             />
           </div>
@@ -30,7 +30,7 @@ export function About() {
           <Reveal delay={0.1}>
             <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground">
               <p>
-                ADITYA INN began with a simple belief — that true hospitality is felt,
+                THE GRAND AURELIA began with a simple belief — that true hospitality is felt,
                 not advertised. It lives in a spotless room, a genuine smile at the
                 front desk, and the quiet confidence that you’re truly cared for.
               </p>

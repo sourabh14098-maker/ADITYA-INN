@@ -8,7 +8,7 @@ import { Reveal } from './reveal'
 export function Location() {
   const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${contact.mapsQuery}`
   const embedUrl = `https://maps.google.com/maps?q=${contact.mapsQuery}&t=&z=14&ie=UTF8&iwloc=&output=embed`
-  const waUrl = whatsappLink('Hello ADITYA INN! I would like to inquire about room availability.')
+  const waUrl = whatsappLink('Hello THE GRAND AURELIA! I would like to inquire about room availability.')
 
   const details = [
     { icon: MapPin, label: 'Address', value: contact.address, href: undefined },
@@ -101,7 +101,7 @@ export function Location() {
         <Reveal delay={0.15} className="h-full min-h-[380px]">
           <div className="h-full min-h-[380px] overflow-hidden rounded-md border border-border/80 shadow-md">
             <iframe
-              title={`ADITYA INN location map at ${hotel.address}`}
+              title={`THE GRAND AURELIA location map at ${hotel.address}`}
               src={embedUrl}
               className="h-full min-h-[380px] w-full grayscale-[0.25]"
               loading="lazy"

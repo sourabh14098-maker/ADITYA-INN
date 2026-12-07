@@ -41,7 +41,7 @@ export function Gallery() {
     <section id="gallery" className="mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-32">
       <SectionHeading
         eyebrow="Gallery"
-        title="Explore ADITYA INN"
+        title="Explore THE GRAND AURELIA"
         subtitle="A glimpse into our rooms, interiors, dining and quiet corners waiting to be discovered."
       />
 

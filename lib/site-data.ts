@@ -179,7 +179,7 @@ export const galleryImages: GalleryImage[] = [
   { src: '/images/room-premium.png', category: 'Rooms', alt: 'Premium room with king bed', span: 'tall' },
   { src: '/images/gallery-dining.png', category: 'Dining', alt: 'Elegant hotel restaurant' },
   { src: '/images/gallery-interior.png', category: 'Interiors', alt: 'Warm hotel lounge interior' },
-  { src: '/images/hero.png', category: 'Exterior', alt: 'Hotel exterior at dusk', span: 'wide' },
+  { src: '/images/hero-lobby.jpg', category: 'Interiors', alt: 'Grand hotel lobby lounge', span: 'wide' },
   { src: '/images/gallery-bath.png', category: 'Interiors', alt: 'Luxury hotel bathroom' },
   { src: '/images/gallery-experience.png', category: 'Dining', alt: 'Breakfast in bed' },
   { src: '/images/room-deluxe.png', category: 'Rooms', alt: 'Deluxe room interior', span: 'tall' },
@@ -206,7 +206,7 @@ export const testimonials: Testimonial[] = [
     location: 'Bengaluru, India',
     rating: 5,
     review:
-      'ADITYA INN strikes the perfect balance between elegance and comfort. Every detail felt considered, and the service was genuinely heartfelt. We’ll be back.',
+      'THE GRAND AURELIA strikes the perfect balance between elegance and comfort. Every detail felt considered, and the service was genuinely heartfelt. We’ll be back.',
   },
   {
     name: 'Meera Iyer',

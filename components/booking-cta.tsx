@@ -8,7 +8,7 @@ export function BookingCTA() {
       <div className="absolute inset-0">
         <img
           src="/images/gallery-pool.png"
-          alt="ADITYA INN courtyard pool at golden hour"
+          alt="THE GRAND AURELIA courtyard pool at golden hour"
           className="h-full w-full object-cover"
           loading="lazy"
         />
@@ -32,7 +32,7 @@ export function BookingCTA() {
           transition={{ duration: 0.8, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
           className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-pretty text-ivory/80 sm:text-lg"
         >
-          Book your stay at ADITYA INN and experience comfort with genuine hospitality.
+          Book your stay at THE GRAND AURELIA and experience comfort with timeless elegance.
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 30 }}

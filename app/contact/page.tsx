@@ -6,9 +6,9 @@ import { Footer } from '@/components/footer'
 import { WhatsAppButton } from '@/components/whatsapp-button'
 
 export const metadata = {
-  title: 'Contact & Location | ADITYA INN',
+  title: 'Contact & Location | THE GRAND AURELIA',
   description:
-    'Get directions, call our 24/7 front desk, message us on WhatsApp, or find ADITYA INN on Google Maps.',
+    'Get directions, call our 24/7 front desk, message us on WhatsApp, or find THE GRAND AURELIA on Google Maps.',
 }
 
 export default function ContactPage() {
@@ -19,7 +19,7 @@ export default function ContactPage() {
         eyebrow="Reach Out"
         title="Contact & Location"
         subtitle="We look forward to welcoming you. Reach out directly or visit our front desk open 24/7."
-        bgImage="/images/hero.png"
+        bgImage="/images/hero-lobby.jpg"
       />
       <Location />
       <BookingCTA />

@@ -8,9 +8,9 @@ import { Footer } from '@/components/footer'
 import { WhatsAppButton } from '@/components/whatsapp-button'
 
 export const metadata = {
-  title: 'About Us | ADITYA INN',
+  title: 'About Us | THE GRAND AURELIA',
   description:
-    'Learn about ADITYA INN — our story, values, and dedication to genuine hospitality and heartfelt care.',
+    'Learn about THE GRAND AURELIA — our story, values, and dedication to refined hospitality and heartfelt care.',
 }
 
 export default function AboutPage() {
@@ -19,9 +19,9 @@ export default function AboutPage() {
       <Navbar />
       <PageHeader
         eyebrow="Our Hospitality"
-        title="About ADITYA INN"
+        title="About THE GRAND AURELIA"
         subtitle="Built around warm hospitality, thoughtful comfort and genuine care for every guest."
-        bgImage="/images/about.png"
+        bgImage="/images/about.jpg"
       />
       <About />
       <Introduction />

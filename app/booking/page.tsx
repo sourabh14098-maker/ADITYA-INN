@@ -6,9 +6,9 @@ import { Footer } from '@/components/footer'
 import { WhatsAppButton } from '@/components/whatsapp-button'
 
 export const metadata = {
-  title: 'Book Your Stay | ADITYA INN',
+  title: 'Book Your Stay | THE GRAND AURELIA',
   description:
-    'Reserve your room at ADITYA INN. Select check-in and check-out dates, guest count and room options.',
+    'Reserve your room at THE GRAND AURELIA. Select check-in and check-out dates, guest count and room options.',
 }
 
 export default function BookingPage() {

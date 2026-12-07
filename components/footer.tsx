@@ -34,7 +34,7 @@ export function Footer() {
   const socials = [
     { icon: InstagramIcon, label: 'Instagram', href: hotel.social.instagram },
     { icon: FacebookIcon, label: 'Facebook', href: hotel.social.facebook },
-    { icon: WhatsAppIcon, label: 'WhatsApp', href: whatsappLink('Hello ADITYA INN! I am visiting from your website.') },
+    { icon: WhatsAppIcon, label: 'WhatsApp', href: whatsappLink('Hello THE GRAND AURELIA! I am visiting from your website.') },
   ]
 
   return (
@@ -42,14 +42,14 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
-            <Link href="/" className="inline-flex flex-col leading-none">
-              <span className="font-serif text-2xl tracking-[0.28em] text-ivory">ADITYA</span>
-              <span className="mt-1 flex items-center gap-2">
-                <span className="h-px w-6 bg-gold" />
-                <span className="text-[0.6rem] font-medium tracking-[0.5em] text-ivory/60 uppercase">
-                  Inn
+            <Link href="/" className="inline-flex flex-col leading-none" aria-label="THE GRAND AURELIA — Home">
+              <span className="flex items-center gap-2">
+                <span className="h-px w-5 bg-gold" />
+                <span className="text-[0.58rem] font-medium tracking-[0.42em] text-gold-soft uppercase">
+                  The Grand
                 </span>
               </span>
+              <span className="mt-0.5 font-serif text-2xl tracking-[0.24em] text-ivory">AURELIA</span>
             </Link>
             <p className="mt-5 max-w-xs text-xs leading-relaxed text-ivory/60 sm:text-sm">
               {hotel.description}

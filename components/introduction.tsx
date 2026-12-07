@@ -12,7 +12,7 @@ export function Introduction() {
             <div className="overflow-hidden rounded-md">
               <img
                 src="/images/intro-main.png"
-                alt="Warm and elegant ADITYA INN lobby lounge"
+                alt="Warm and elegant THE GRAND AURELIA lobby lounge"
                 className="aspect-[4/5] w-full object-cover"
               />
             </div>
@@ -36,7 +36,7 @@ export function Introduction() {
           <Reveal>
             <span className="flex items-center gap-2 text-xs font-medium tracking-[0.35em] text-gold uppercase">
               <span className="h-px w-6 bg-gold" />
-              Welcome to ADITYA INN
+              Welcome to THE GRAND AURELIA
             </span>
             <h2 className="mt-5 font-serif text-3xl leading-tight text-balance sm:text-4xl md:text-[2.75rem]">
               Where Comfort Meets Warm Hospitality
@@ -46,8 +46,8 @@ export function Introduction() {
           <Reveal delay={0.1}>
             <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground">
               <p>
-                Tucked away from the rush yet close to everything that matters, ADITYA
-                INN is a place designed around a single idea — that a hotel should feel
+                Tucked away from the rush yet close to everything that matters, THE GRAND
+                AURELIA is a place designed around a single idea — that a hotel should feel
                 like a warm welcome, not just a room key.
               </p>
               <p>

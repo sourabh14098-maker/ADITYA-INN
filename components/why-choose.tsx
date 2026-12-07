@@ -9,7 +9,7 @@ export function WhyChoose() {
   return (
     <section className="mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-32">
       <SectionHeading
-        eyebrow="Why ADITYA INN"
+        eyebrow="Why THE GRAND AURELIA"
         title="A Stay Built Around You"
         subtitle="Every detail is designed to make your time with us effortless, comfortable and genuinely warm."
       />

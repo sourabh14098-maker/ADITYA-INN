@@ -36,7 +36,7 @@ export function Rooms() {
               <div className="relative aspect-[4/3] overflow-hidden bg-charcoal/5">
                 <img
                   src={room.image || '/placeholder.svg'}
-                  alt={`${room.name} at ADITYA INN`}
+                  alt={`${room.name} at THE GRAND AURELIA`}
                   className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105"
                   loading="lazy"
                 />

@@ -6,9 +6,9 @@ import { Footer } from '@/components/footer'
 import { WhatsAppButton } from '@/components/whatsapp-button'
 
 export const metadata = {
-  title: 'Gallery | ADITYA INN',
+  title: 'Gallery | THE GRAND AURELIA',
   description:
-    'Explore photos of ADITYA INN rooms, interiors, dining and quiet spaces.',
+    'Explore photos of THE GRAND AURELIA rooms, interiors, dining and quiet spaces.',
 }
 
 export default function GalleryPage() {
@@ -17,7 +17,7 @@ export default function GalleryPage() {
       <Navbar />
       <PageHeader
         eyebrow="Visual Tour"
-        title="Explore ADITYA INN"
+        title="Explore THE GRAND AURELIA"
         subtitle="A glimpse into our rooms, warm interiors, dining spaces and quiet corners."
         bgImage="/images/gallery-dining.png"
       />
